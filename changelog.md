@@ -1,6 +1,11 @@
 Upcoming (TBD)
 ==============
 
+Features
+---------
+* Allow styling prompts with HTML-like tags.
+
+
 Documentation
 ---------
 * Give example for ANSI prompt colors in `~/.myclirc`.
